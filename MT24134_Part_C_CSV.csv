@@ -1,0 +1,7 @@
+Program,Worker,CPU%,DiskIO,Time(s)
+progA,cpu,1.98,0.00,0.26
+progA,mem,2.34,0.00,0.00
+progA,io,4.41,0.00,0.00
+progB,cpu,2.37,0.00,0.15
+progB,mem,1.58,0.00,0.00
+progB,io,14.98,0.00,0.00
